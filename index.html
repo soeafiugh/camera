@@ -113,7 +113,10 @@ document.getElementById('toStep2').onclick=async()=>{
         document.getElementById('step1').style.display='none';
         document.getElementById('step2').style.display='block';
         video.style.display='block';
-    }catch(e){alert("カメラの許可が必要です。");}
+        }catch(e){
+  console.error(e);
+  alert(e.message);
+}
 };
 
 snap.onclick=async()=>{
